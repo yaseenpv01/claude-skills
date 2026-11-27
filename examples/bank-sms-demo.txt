@@ -1,0 +1,15 @@
+01 Nov  DEMO BANK: AED 6,500.00 credited to A/c XX4821. SALARY NOV.
+01 Nov  DEMO BANK: AED 2,200.00 transferred from A/c XX4821 to DEMO REAL ESTATE. Ref: RENT NOV.
+02 Nov  DEMO BANK: Purchase of AED 1,500.00 at DEMO EXCHANGE HOUSE with card XX9034.
+03 Nov  DEMO BANK: Purchase of AED 312.40 at HYPERMARKET KARAMA with card XX9034.
+05 Nov  DEMO BANK: Purchase of AED 120.00 at FUEL STATION 14 with card XX9034.
+07 Nov  DEMO BANK: Purchase of AED 86.50 at FOOD DELIVERY APP with card XX9034.
+09 Nov  DEMO BANK: 482913 is your OTP. Do not share it with anyone.
+10 Nov  DEMO BANK: AED 310.00 paid to ELECTRICITY AND WATER from A/c XX4821.
+12 Nov  DEMO BANK: Purchase of AED 100.00 at MOBILE RECHARGE with card XX9034.
+14 Nov  DEMO BANK: Purchase of AED 64.00 at FOOD DELIVERY APP with card XX9034.
+15 Nov  DEMO BANK: Purchase of AED 249.00 at ONLINE SHOP with card XX9034.
+18 Nov  DEMO BANK: AED 500.00 withdrawn at ATM with card XX9034.
+20 Nov  DEMO BANK: Purchase of AED 72.25 at FOOD DELIVERY APP with card XX9034.
+22 Nov  DEMO BANK: Purchase of AED at STAR TRADI
+24 Nov  DEMO BANK: Purchase of AED 145.00 at STAR TRADING LLC with card XX9034.
